@@ -1,0 +1,53 @@
+# Фото культур
+
+Реальные фотографии с Wikimedia Commons под свободными лицензиями (CC0, общественное достояние, CC BY, CC BY-SA). Для сайта они кадрированы, уменьшены и сохранены в WebP: `<id>.webp` — обложка, `<id>-icon.webp` — квадратная иконка 240×240. Имя файла совпадает с `id` культуры в `/api/catalog`. Изменённые версии снимков под CC BY-SA распространяются на тех же условиях; полное авторство и лицензия — на странице файла по ссылке.
+
+- Томат (обложка и иконка): «Tomatoes 2026 G1.jpg», George Chernilevsky, CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Tomatoes_2026_G1.jpg
+- Огурец (обложка и иконка): «Melbourne (AU), Queen Victoria Market -- 2019 -- 1543.jpg», Dietmar Rabich, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Melbourne_(AU),_Queen_Victoria_Market_--_2019_--_1543.jpg
+- Картофель (обложка и иконка): «Solanum tuberosum Red Scarlett20170523 7825.jpg», Bff, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Solanum_tuberosum_Red_Scarlett20170523_7825.jpg
+- Морковь (обложка): «Carrots at Ljubljana Central Market.JPG», domdomegg, CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Carrots_at_Ljubljana_Central_Market.JPG
+- Морковь (иконка): «Münster, Domplatz, Wochenmarkt -- 2019 -- 2663.jpg», Dietmar Rabich, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Domplatz,_Wochenmarkt_--_2019_--_2663.jpg
+- Свёкла (обложка и иконка): «Beta vulgaris, San Francisco farmers market.jpg», Frank Schulenburg, CC0 — https://commons.wikimedia.org/wiki/File:Beta_vulgaris,_San_Francisco_farmers_market.jpg
+- Лук репчатый (обложка и иконка): «Zwiebeln auf Antigua.jpg», CHK46, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Zwiebeln_auf_Antigua.jpg
+- Чеснок озимый (обложка и иконка): «GarlicBasket.jpg», Jonathunder, CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:GarlicBasket.jpg
+- Сладкий перец (обложка и иконка): «Orange bell-peppers Rouffignac.jpg», Jebulon, CC0 — https://commons.wikimedia.org/wiki/File:Orange_bell-peppers_Rouffignac.jpg
+- Острый перец (обложка и иконка): «Gewuerze 001 2016 11 26.jpg», Friedrich Haag, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Gewuerze_001_2016_11_26.jpg
+- Баклажан (обложка и иконка): «Solanum melongena 24 08 2012 (1).JPG», Joydeep, CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Solanum_melongena_24_08_2012_(1).JPG
+- Капуста (обложка и иконка): «Brassica oleracea 2011 G1.jpg», George Chernilevsky, Public domain — https://commons.wikimedia.org/wiki/File:Brassica_oleracea_2011_G1.jpg
+- Брокколи (обложка и иконка): «Brocoli 03.jpg», Coyau, CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Brocoli_03.jpg
+- Цветная капуста (обложка): «Brassica oleracea var. botrytis (Coliflor).jpg», Rjcastillo, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Brassica_oleracea_var._botrytis_(Coliflor).jpg
+- Цветная капуста (иконка): «Chou-fleur 02.jpg», Coyau, CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Chou-fleur_02.jpg
+- Кабачок (обложка и иконка): «-2020-08-02 Courgettes (Cucurbita pepo), Trimingham, Norfolk.JPG», Kolforn (просит сообщать об использовании вне проектов Викимедиа), CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:-2020-08-02_Courgettes_(Cucurbita_pepo),_Trimingham,_Norfolk.JPG
+- Тыква (обложка): «Cucurbita 2011 G1.jpg», George Chernilevsky, Public domain — https://commons.wikimedia.org/wiki/File:Cucurbita_2011_G1.jpg
+- Тыква (иконка): «Cucurbita maxima 02 - Orange.jpg», User:Nino Barbieri, CC BY 2.5 — https://commons.wikimedia.org/wiki/File:Cucurbita_maxima_02_-_Orange.jpg
+- Дыня (обложка): «Rockmelons.JPG», Toby Hudson, CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Rockmelons.JPG
+- Дыня (иконка): «Cucumis melo on white background.jpg», Filo gèn', CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Cucumis_melo_on_white_background.jpg
+- Арбуз (обложка и иконка): «Sliced Watermelon.jpg», Harsha K R, CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Sliced_Watermelon.jpg
+- Сахарная кукуруза (обложка и иконка): «YellowCorn.jpg», Jonathunder, CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:YellowCorn.jpg
+- Фасоль (обложка): «Phaseolus Vulgaris.jpg», Aldrina A Manashe, CC0 — https://commons.wikimedia.org/wiki/File:Phaseolus_Vulgaris.jpg
+- Фасоль (иконка): «Bohnen - Phaseolus vulgaris - Rhizoctonia solani - Howard F. Schwartz.jpg», Howard F. Schwartz, Colorado State University, Bugwood.org, CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Bohnen_-_Phaseolus_vulgaris_-_Rhizoctonia_solani_-_Howard_F._Schwartz.jpg
+- Горох (обложка и иконка): «-2020-06-28 Garden pea (Pisum sativum), Trimingham, Norfolk (1).JPG», Kolforn (просит сообщать об использовании вне проектов Викимедиа), CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:-2020-06-28_Garden_pea_(Pisum_sativum),_Trimingham,_Norfolk_(1).JPG
+- Редис (обложка и иконка): «Radieschen - Stadtmarkt Augsburg Juni 2015 8613.jpg», Hubertl, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Radieschen_-_Stadtmarkt_Augsburg_Juni_2015_8613.jpg
+- Салат (обложка): «Zwei Blattsalate der Sorte Lollo Rosso auf dem Linke Hof.jpg», August Geyler, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Zwei_Blattsalate_der_Sorte_Lollo_Rosso_auf_dem_Linke_Hof.jpg
+- Салат (иконка): «Lactuca sativa 'Ashbrook'.jpg», DeFacto, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Lactuca_sativa_%27Ashbrook%27.jpg
+- Шпинат (обложка и иконка): «Basella alba leaves 27052014.jpg», Joydeep, CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Basella_alba_leaves_27052014.jpg
+- Руккола (обложка и иконка): «Eruca sativa 001.JPG», H. Zell, CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Eruca_sativa_001.JPG
+- Укроп (обложка и иконка): «Aneth FR 2012.jpg», JLPC, CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Aneth_FR_2012.jpg
+- Петрушка (обложка и иконка): «Petersilie - Nahaufnahme.JPG», Blackerking, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Petersilie_-_Nahaufnahme.JPG
+- Базилик (обложка и иконка): «Ocimum basilicum CG NBG LR.jpg», PumpkinSky, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Ocimum_basilicum_CG_NBG_LR.jpg
+- Клубника (обложка): «Bowl of Strawberries.jpg», ShakataGaNai, CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Bowl_of_Strawberries.jpg
+- Клубника (иконка): «Garden strawberry (Fragaria × ananassa) single2.jpg», Ivar Leidus, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Garden_strawberry_(Fragaria_%C3%97_ananassa)_single2.jpg
+- Малина (обложка): «Raspberries (Rubus idaeus).jpg», Ivar Leidus, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Raspberries_(Rubus_idaeus).jpg
+- Малина (иконка): «Framboise Margy 3.jpg», Vassil, Public domain — https://commons.wikimedia.org/wiki/File:Framboise_Margy_3.jpg
+- Смородина (обложка и иконка): «Schwarze Johannisbeeren Makro.jpg», Aconcagua, CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Schwarze_Johannisbeeren_Makro.jpg
+- Крыжовник (обложка и иконка): «Gooseberries.jpg», neurovelho, CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Gooseberries.jpg
+- Виноград (обложка): «Uva nera da vino - grappoli 1.jpg», Anna.Massini, CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Uva_nera_da_vino_-_grappoli_1.jpg
+- Виноград (иконка): «Muskat Bleu.jpg», Fischer.H, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Muskat_Bleu.jpg
+- Яблоня (обложка): «Apples in basket 2018 G2.jpg», George Chernilevsky, Public domain — https://commons.wikimedia.org/wiki/File:Apples_in_basket_2018_G2.jpg
+- Яблоня (иконка): «Apple Malus domestica Zoete Peppel. (actm).jpg», Agnes Monkelbaan, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Apple_Malus_domestica_Zoete_Peppel._(actm).jpg
+- Груша (обложка): «Four pears.jpg», Rhododendrites, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Four_pears.jpg
+- Груша (иконка): «D'anjou pear.jpg», Rhododendrites, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:D%27anjou_pear.jpg
+- Слива (обложка): «Prunes Viktualienmarkt Munich.jpg», Jebulon, CC0 — https://commons.wikimedia.org/wiki/File:Prunes_Viktualienmarkt_Munich.jpg
+- Слива (иконка): «Red-Plums.jpg», Evan-Amos, CC0 — https://commons.wikimedia.org/wiki/File:Red-Plums.jpg
+- Абрикос (обложка): «Apricot fruits on tree, Niğde 2017-08-05 01-1.jpg», Zeynel Cebeci, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Apricot_fruits_on_tree,_Ni%C4%9Fde_2017-08-05_01-1.jpg
+- Абрикос (иконка): «Apricot whole444.jpg», Benjamint444, CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Apricot_whole444.jpg
